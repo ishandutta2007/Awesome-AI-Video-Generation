@@ -91,6 +91,9 @@ Repositories are sorted below by **GitHub Stars_Count** (descending):
 - **[ShortSmash](https://github.com/hydope/shortsmash)** [<img src="https://img.shields.io/github/stars/hydope/shortsmash?style=social&color=white" alt="Stars"/>](https://github.com/hydope/shortsmash/stargazers)  
   🎬 Open-source prompt-to-published short-video pipeline: AI script, neural voiceover in 50 languages, AI-verified stock footage, karaoke captions, and one-click publish to 10 platforms.
 
+- **[Awesome AI Reel Prompts](https://github.com/Ninglz/awesome-ai-reel-prompts)** [<img src="https://img.shields.io/github/stars/Ninglz/awesome-ai-reel-prompts?style=social&color=white" alt="Stars"/>](https://github.com/Ninglz/awesome-ai-reel-prompts/stargazers)  
+  🎬 Curated 9:16 vertical AI video prompts, camera motion formulas, and multi-model selection benchmarks (Kling, Seedance, Veo) for Reels, Shorts, and TikTok.
+
 ---
 
 ## 🛠️ Additional Open-Source Options & Production Stacks
