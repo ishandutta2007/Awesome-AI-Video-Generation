@@ -52,6 +52,8 @@ The table below lists top commercial AI video platforms sorted by **Estimated Co
 
 ---
 
+- **[GrokVideo HappyWan](https://grokvideo.app/happywan)** — Try HappyWan AI Video free online with 1 complimentary 4s clip with sound; upgrade to 45s HD pay-as-you-go with never-expiring credits and no forced subscription.
+
 ## ⚡ Open-Source GitHub Projects & Models
 
 Open-weight video generation models have advanced dramatically. Self-hosting via node-based orchestration tools like **ComfyUI** allows creators to run state-of-the-art text-to-video and image-to-video models locally.
