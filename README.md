@@ -49,6 +49,7 @@ The table below lists top commercial AI video platforms sorted by **Estimated Co
 | **[PixVerse](https://pixverse.ai/)** 🇨🇳 | Generative AI video creation platform for short viral clips and expressive motion models. | **~$100 Million+ Valuation** | $10/month (Standard plan) | 60 free credits daily + initial 90 signup credits (watermarked) |
 | **[Elai.io](https://elai.io/)** 🇺🇸 | AI avatar text-to-video platform for automated training video creation at scale. | **~$30 Million Valuation** | $23/month (Creator plan, annual) | 1 minute of total video render time on signup |
 | **[Colossyan](https://www.colossyan.com/)** 🇬🇧 | AI video presenter platform built specifically for workplace learning & corporate HR teams. | **~$25 Million Valuation** | $19/month (Starter plan, annual) | 20 minutes of video generation per month |
+| **[ModelPop AI](https://modelpop.dev/)** | Unified pay-as-you-go REST API & MCP server for Alibaba HappyWan (Wan 4, 2–45s), ByteDance Seedance 2.5, MiniMax H3, Wan 3.0, and Grok Imagine Video 1.5 with automatic $0 refunds on failed renders. | **Independent / bootstrapped** *(API gateway)* | Pay-as-you-go ($0/month; from $0.028/s) | $0 monthly subscription; no minimum commitment |
 
 ---
 
