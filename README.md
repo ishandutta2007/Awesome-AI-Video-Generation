@@ -91,6 +91,10 @@ Repositories are sorted below by **GitHub Stars_Count** (descending):
 - **[ShortSmash](https://github.com/hydope/shortsmash)** [<img src="https://img.shields.io/github/stars/hydope/shortsmash?style=social&color=white" alt="Stars"/>](https://github.com/hydope/shortsmash/stargazers)  
   🎬 Open-source prompt-to-published short-video pipeline: AI script, neural voiceover in 50 languages, AI-verified stock footage, karaoke captions, and one-click publish to 10 platforms.
 
+- **[Shine-audience-lab](https://github.com/shine9527-hash/Shine-audience-lab)** [<img src="https://img.shields.io/github/stars/shine9527-hash/Shine-audience-lab?style=social&color=white" alt="Stars"/>](https://github.com/shine9527-hash/Shine-audience-lab/stargazers)
+  🎯 Open-source local-first retention X-ray for short-form AI videos (Kling/Veo/Sora): causal prefix slicing, 4-part surgical edit briefs, and 24–25h calibration.
+
+
 ---
 
 ## 🛠️ Additional Open-Source Options & Production Stacks
